@@ -4,6 +4,7 @@
     <PackageProjectUrl>https://github.com/Abderrelmsd/Lens</PackageProjectUrl>
     <PackageId>Lens</PackageId>
     <Description>Cross-tenant, ops-only observability on Cistern + Strata: logs, traces, metrics, threshold alerts and scheduled retention.</Description>
+    <PackageTags>dotnet;csharp;observability;logging;metrics;tracing;alerting</PackageTags>
     <RootNamespace>Lens</RootNamespace>
   </PropertyGroup>
   <ItemGroup>
