@@ -7,7 +7,7 @@ Use it for the platform team's view ("what is failing, for whom, and when did it
 ## Install
 
 ```bash
-dotnet add package Lens
+dotnet add package abderrelmsd.Lens
 ```
 
 ## Quick start
