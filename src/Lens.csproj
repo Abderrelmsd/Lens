@@ -2,7 +2,7 @@
   <PropertyGroup>
     <RepositoryUrl>https://github.com/Abderrelmsd/Lens</RepositoryUrl>
     <PackageProjectUrl>https://github.com/Abderrelmsd/Lens</PackageProjectUrl>
-    <PackageId>abderrelmsd.Lens</PackageId>
+    <PackageId>Abderrelmsd.Lens</PackageId>
     <Description>Cross-tenant, ops-only observability on Cistern + Strata: logs, traces, metrics, threshold alerts and scheduled retention.</Description>
     <PackageTags>dotnet;csharp;observability;logging;metrics;tracing;alerting</PackageTags>
     <RootNamespace>Lens</RootNamespace>
@@ -13,10 +13,10 @@
     <PackageReference Include="Microsoft.Extensions.Options" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Options.DataAnnotations" Version="10.0.12" />
     <PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.12" />
-    <PackageReference Include="abderrelmsd.Cistern" Version="0.1.0" />
-    <PackageReference Include="abderrelmsd.Strata" Version="0.1.0" />
-    <PackageReference Include="abderrelmsd.Bedrock" Version="0.4.1" />
-    <PackageReference Include="abderrelmsd.Mesh" Version="0.1.0" />
-    <PackageReference Include="abderrelmsd.Metronome" Version="0.1.0" />
+    <PackageReference Include="Abderrelmsd.Cistern" Version="0.1.0" />
+    <PackageReference Include="Abderrelmsd.Strata" Version="0.1.0" />
+    <PackageReference Include="Abderrelmsd.Bedrock" Version="0.4.1" />
+    <PackageReference Include="Abderrelmsd.Mesh" Version="0.1.0" />
+    <PackageReference Include="Abderrelmsd.Metronome" Version="0.1.0" />
   </ItemGroup>
 </Project>
